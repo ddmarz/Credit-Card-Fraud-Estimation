@@ -4,4 +4,4 @@ The main goal here is, rather than achieving 100% accuracy, to work in a common 
 
 The work is split into two files because I like my work to be clean:
 - EDA.ipynb: this is the exploratory data analysis. It's a dive in the data, from the obvious checks like missing data and data types, to the assessment of the most interesting features and possible outliers handling.
-- models.ipynb: first models and first results. Then, some variations to the approaches (TBD, gotta enjoy some post-graduation vacations).
+- baselines.ipynb: first models and first results. Then, some variations to the approaches (TBD, gotta enjoy some post-graduation vacations). 
