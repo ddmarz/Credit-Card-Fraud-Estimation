@@ -40,7 +40,7 @@ Key takeaways:
 - **SMOTE preserves the ranking ability** of the models (same AUC-PR), but inflates their probabilities: the drop in precision is a threshold problem, not a modelling one.
 - From an economic point of view, XGBoost and SMOTE XGBoost are almost equivalent; which one is better depends on the actual cost of reviewing an alert, that I just assumed.
 
-## Next steps
+## Possible next steps
 
 - Tune the decision threshold on a validation set, maximising net savings instead of F1.
 - Use cross-validation to get more robust estimates (the test set contains only 98 frauds).
